@@ -1,10 +1,13 @@
-### Backend Developer
-- 백엔드 개발자로서 산출물(제품/코드 혹은 인프라 등)에 대해 책임을 지려 노력합니다.
-- 크로스플랫폼 프레임워크인 **플러터**를 통해 앱([구글 플레이](https://play.google.com/store/apps/details?id=com.crinity.gcloud)/[앱스토어](https://apps.apple.com/kr/app/id6462401916))을 배포 및 서비스하고 있습니다.
-  - 앱 개발팀의 유지보수 중단으로 인한 기술 지원 어려움을 해결하고자 하였습니다.
+### Backend Engineer · Java / Spring
 
-<div align=center>
+웹메일과 협업툴 서비스의 백엔드를 개발 및 운영하고 있습니다.
 
-[![Tech Blog Badge](https://img.shields.io/badge/-Tech%20blog-black?style=flat-square&logo=tistory)](https://blog.dglee.co.kr)
-[![Gmail Badge](https://img.shields.io/badge/-Gmail-d14836?style=flat-square&logo=Gmail&logoColor=white)](mailto:dglee.dev@gmail.com)
-</div>
+**주요 경험**
+
+- 스키마 기반 멀티테넌시 설계 및 전환
+- MCP 서버 및 OAuth 2.0 인증 체계 구축
+- 공공 클라우드 보안 인증(CSAP) 대응
+
+**기술**
+
+Java, Spring Boot, JPA(Hibernate), MyBatis, MySQL, Linux, AWS, Docker, Jenkins
